@@ -1,0 +1,601 @@
+text,category,priority,stratify_label
+i contacted customer support. refund request. i would appreciate your assistance.,billing,low,billing_low
+i need assistance with my request. incorrect invoice. please help me when possible.,billing,low,billing_low
+i need assistance with my request. unexpected charge. please help me when possible.,billing,low,billing_low
+i need assistance with my request. payment failed. i would appreciate your assistance.,billing,low,billing_low
+i noticed this while using the service. payment failed. there is no immediate rush.,billing,low,billing_low
+i am facing this problem today. duplicate payment. i have a small question about this issue.,billing,low,billing_low
+i need assistance with my request. refund request. there is no immediate rush.,billing,low,billing_low
+i am facing this problem today. invoice missing. there is no immediate rush.,billing,low,billing_low
+i need assistance with my request. refund request. please help me when possible.,billing,low,billing_low
+i contacted customer support. subscription fee. i would appreciate your assistance.,billing,low,billing_low
+i contacted customer support. incorrect invoice. there is no immediate rush.,billing,low,billing_low
+i am facing this problem today. incorrect invoice. please help me when possible.,billing,low,billing_low
+i am facing this problem today. refund request. please help me when possible.,billing,low,billing_low
+i am facing this problem today. payment failed. please help me when possible.,billing,low,billing_low
+i am facing this problem today. payment failed. there is no immediate rush.,billing,low,billing_low
+i noticed this while using the service. invoice missing. i have a small question about this issue.,billing,low,billing_low
+i need assistance with my request. billing error. i would appreciate your assistance.,billing,low,billing_low
+i need assistance with my request. payment failed. i have a small question about this issue.,billing,low,billing_low
+i contacted customer support. billing error. there is no immediate rush.,billing,low,billing_low
+i am facing this problem today. subscription fee. there is no immediate rush.,billing,low,billing_low
+i contacted customer support. payment failed. there is no immediate rush.,billing,low,billing_low
+i need assistance with my request. payment confirmation. i have a small question about this issue.,billing,low,billing_low
+i am facing this problem today. unexpected charge. please help me when possible.,billing,low,billing_low
+i noticed this while using the service. incorrect invoice. i have a small question about this issue.,billing,low,billing_low
+i contacted customer support. duplicate payment. there is no immediate rush.,billing,low,billing_low
+i need assistance with my request. billing error. please help me when possible.,billing,low,billing_low
+i am facing this problem today. tax issue. please help me when possible.,billing,low,billing_low
+i noticed this while using the service. invoice missing. there is no immediate rush.,billing,low,billing_low
+i am facing this problem today. duplicate payment. please help me when possible.,billing,low,billing_low
+i need assistance with my request. billing error. i have a small question about this issue.,billing,low,billing_low
+i need assistance with my request. tax issue. please help me when possible.,billing,low,billing_low
+i noticed this while using the service. billing error. there is no immediate rush.,billing,low,billing_low
+i am facing this problem today. billing error. i have a small question about this issue.,billing,low,billing_low
+i contacted customer support. payment failed. i have a small question about this issue.,billing,low,billing_low
+i contacted customer support. incorrect invoice. i would appreciate your assistance.,billing,low,billing_low
+i noticed this while using the service. duplicate payment. i would appreciate your assistance.,billing,low,billing_low
+i need assistance with my request. invoice missing. please help me when possible.,billing,low,billing_low
+i contacted customer support. duplicate payment. i would appreciate your assistance.,billing,low,billing_low
+i noticed this while using the service. unexpected charge. i would appreciate your assistance.,billing,low,billing_low
+i noticed this while using the service. duplicate payment. i have a small question about this issue.,billing,low,billing_low
+i am facing this problem today. incorrect invoice. this issue is affecting my work.,billing,medium,billing_medium
+i noticed this while using the service. payment confirmation. please look into this problem.,billing,medium,billing_medium
+i noticed this while using the service. invoice missing. this issue is affecting my work.,billing,medium,billing_medium
+i am facing this problem today. refund request. i am waiting for a solution.,billing,medium,billing_medium
+i contacted customer support. subscription fee. i need help resolving this issue soon.,billing,medium,billing_medium
+i contacted customer support. refund request. please look into this problem.,billing,medium,billing_medium
+i noticed this while using the service. invoice missing. i am waiting for a solution.,billing,medium,billing_medium
+i am facing this problem today. unexpected charge. this issue is affecting my work.,billing,medium,billing_medium
+i contacted customer support. tax issue. i am waiting for a solution.,billing,medium,billing_medium
+i am facing this problem today. billing error. i need help resolving this issue soon.,billing,medium,billing_medium
+i noticed this while using the service. payment failed. i need help resolving this issue soon.,billing,medium,billing_medium
+i noticed this while using the service. refund request. i need help resolving this issue soon.,billing,medium,billing_medium
+i am facing this problem today. billing error. i am waiting for a solution.,billing,medium,billing_medium
+i need assistance with my request. payment failed. this issue is affecting my work.,billing,medium,billing_medium
+i need assistance with my request. unexpected charge. this issue is affecting my work.,billing,medium,billing_medium
+i need assistance with my request. billing error. this issue is affecting my work.,billing,medium,billing_medium
+i am facing this problem today. payment failed. this issue is affecting my work.,billing,medium,billing_medium
+i noticed this while using the service. refund request. this issue is affecting my work.,billing,medium,billing_medium
+i noticed this while using the service. subscription fee. i need help resolving this issue soon.,billing,medium,billing_medium
+i am facing this problem today. unexpected charge. please look into this problem.,billing,medium,billing_medium
+i contacted customer support. payment confirmation. please look into this problem.,billing,medium,billing_medium
+i noticed this while using the service. tax issue. i am waiting for a solution.,billing,medium,billing_medium
+i noticed this while using the service. duplicate payment. this issue is affecting my work.,billing,medium,billing_medium
+i need assistance with my request. tax issue. i am waiting for a solution.,billing,medium,billing_medium
+i need assistance with my request. tax issue. this issue is affecting my work.,billing,medium,billing_medium
+i noticed this while using the service. payment failed. please look into this problem.,billing,medium,billing_medium
+i contacted customer support. unexpected charge. please look into this problem.,billing,medium,billing_medium
+i need assistance with my request. refund request. i need help resolving this issue soon.,billing,medium,billing_medium
+i am facing this problem today. duplicate payment. this issue is affecting my work.,billing,medium,billing_medium
+i need assistance with my request. payment failed. i am waiting for a solution.,billing,medium,billing_medium
+i noticed this while using the service. billing error. i am waiting for a solution.,billing,medium,billing_medium
+i need assistance with my request. payment confirmation. please look into this problem.,billing,medium,billing_medium
+i noticed this while using the service. billing error. this issue is affecting my work.,billing,medium,billing_medium
+i need assistance with my request. duplicate payment. i need help resolving this issue soon.,billing,medium,billing_medium
+i contacted customer support. invoice missing. i need help resolving this issue soon.,billing,medium,billing_medium
+i noticed this while using the service. tax issue. i need help resolving this issue soon.,billing,medium,billing_medium
+i contacted customer support. tax issue. this issue is affecting my work.,billing,medium,billing_medium
+i contacted customer support. invoice missing. i am waiting for a solution.,billing,medium,billing_medium
+i contacted customer support. refund request. i am waiting for a solution.,billing,medium,billing_medium
+i am facing this problem today. tax issue. please look into this problem.,billing,medium,billing_medium
+i am facing this problem today. tax issue. this is extremely urgent.,billing,high,billing_high
+i need assistance with my request. incorrect invoice. this problem is causing serious trouble.,billing,high,billing_high
+i need assistance with my request. payment failed. please resolve this as soon as possible.,billing,high,billing_high
+i contacted customer support. incorrect invoice. please resolve this as soon as possible.,billing,high,billing_high
+i contacted customer support. tax issue. this is extremely urgent.,billing,high,billing_high
+i need assistance with my request. subscription fee. i need an immediate solution.,billing,high,billing_high
+i contacted customer support. unexpected charge. i need an immediate solution.,billing,high,billing_high
+i contacted customer support. refund request. this is extremely urgent.,billing,high,billing_high
+i need assistance with my request. payment failed. i need an immediate solution.,billing,high,billing_high
+i noticed this while using the service. billing error. this is extremely urgent.,billing,high,billing_high
+i am facing this problem today. billing error. please resolve this as soon as possible.,billing,high,billing_high
+i am facing this problem today. billing error. i need an immediate solution.,billing,high,billing_high
+i am facing this problem today. payment confirmation. this problem is causing serious trouble.,billing,high,billing_high
+i noticed this while using the service. subscription fee. i need an immediate solution.,billing,high,billing_high
+i noticed this while using the service. payment confirmation. i need an immediate solution.,billing,high,billing_high
+i contacted customer support. duplicate payment. i need an immediate solution.,billing,high,billing_high
+i am facing this problem today. unexpected charge. this is extremely urgent.,billing,high,billing_high
+i am facing this problem today. duplicate payment. this is extremely urgent.,billing,high,billing_high
+i am facing this problem today. payment failed. this problem is causing serious trouble.,billing,high,billing_high
+i noticed this while using the service. invoice missing. please resolve this as soon as possible.,billing,high,billing_high
+i am facing this problem today. invoice missing. this problem is causing serious trouble.,billing,high,billing_high
+i noticed this while using the service. subscription fee. this problem is causing serious trouble.,billing,high,billing_high
+i need assistance with my request. billing error. please resolve this as soon as possible.,billing,high,billing_high
+i contacted customer support. tax issue. this problem is causing serious trouble.,billing,high,billing_high
+i contacted customer support. payment failed. please resolve this as soon as possible.,billing,high,billing_high
+i need assistance with my request. invoice missing. this problem is causing serious trouble.,billing,high,billing_high
+i need assistance with my request. invoice missing. this is extremely urgent.,billing,high,billing_high
+i need assistance with my request. payment confirmation. this problem is causing serious trouble.,billing,high,billing_high
+i am facing this problem today. refund request. i need an immediate solution.,billing,high,billing_high
+i contacted customer support. incorrect invoice. this problem is causing serious trouble.,billing,high,billing_high
+i contacted customer support. refund request. this problem is causing serious trouble.,billing,high,billing_high
+i am facing this problem today. duplicate payment. i need an immediate solution.,billing,high,billing_high
+i contacted customer support. duplicate payment. please resolve this as soon as possible.,billing,high,billing_high
+i need assistance with my request. billing error. this is extremely urgent.,billing,high,billing_high
+i am facing this problem today. tax issue. i need an immediate solution.,billing,high,billing_high
+i contacted customer support. billing error. i need an immediate solution.,billing,high,billing_high
+i contacted customer support. unexpected charge. this problem is causing serious trouble.,billing,high,billing_high
+i contacted customer support. billing error. this problem is causing serious trouble.,billing,high,billing_high
+i noticed this while using the service. payment failed. this is extremely urgent.,billing,high,billing_high
+i contacted customer support. payment failed. this is extremely urgent.,billing,high,billing_high
+i contacted customer support. system failure. there is no immediate rush.,technical,low,technical_low
+i am facing this problem today. email not working. please help me when possible.,technical,low,technical_low
+i am facing this problem today. page not responding. please help me when possible.,technical,low,technical_low
+i contacted customer support. slow performance. i have a small question about this issue.,technical,low,technical_low
+i noticed this while using the service. page not responding. i would appreciate your assistance.,technical,low,technical_low
+i need assistance with my request. login error. i have a small question about this issue.,technical,low,technical_low
+i noticed this while using the service. website not loading. i would appreciate your assistance.,technical,low,technical_low
+i noticed this while using the service. page not responding. there is no immediate rush.,technical,low,technical_low
+i contacted customer support. slow performance. please help me when possible.,technical,low,technical_low
+i am facing this problem today. server error. please help me when possible.,technical,low,technical_low
+i contacted customer support. website not loading. i would appreciate your assistance.,technical,low,technical_low
+i am facing this problem today. slow performance. there is no immediate rush.,technical,low,technical_low
+i am facing this problem today. software bug. i would appreciate your assistance.,technical,low,technical_low
+i contacted customer support. application crashing. there is no immediate rush.,technical,low,technical_low
+i contacted customer support. email not working. please help me when possible.,technical,low,technical_low
+i contacted customer support. login error. i have a small question about this issue.,technical,low,technical_low
+i am facing this problem today. slow performance. i have a small question about this issue.,technical,low,technical_low
+i contacted customer support. page not responding. i have a small question about this issue.,technical,low,technical_low
+i noticed this while using the service. application crashing. i would appreciate your assistance.,technical,low,technical_low
+i noticed this while using the service. page not responding. i have a small question about this issue.,technical,low,technical_low
+i am facing this problem today. website not loading. there is no immediate rush.,technical,low,technical_low
+i contacted customer support. slow performance. i would appreciate your assistance.,technical,low,technical_low
+i contacted customer support. page not responding. i would appreciate your assistance.,technical,low,technical_low
+i need assistance with my request. password reset issue. i have a small question about this issue.,technical,low,technical_low
+i am facing this problem today. application crashing. please help me when possible.,technical,low,technical_low
+i am facing this problem today. server error. i would appreciate your assistance.,technical,low,technical_low
+i noticed this while using the service. application crashing. there is no immediate rush.,technical,low,technical_low
+i contacted customer support. system failure. i have a small question about this issue.,technical,low,technical_low
+i need assistance with my request. server error. i have a small question about this issue.,technical,low,technical_low
+i noticed this while using the service. email not working. i would appreciate your assistance.,technical,low,technical_low
+i contacted customer support. login error. please help me when possible.,technical,low,technical_low
+i noticed this while using the service. system failure. please help me when possible.,technical,low,technical_low
+i contacted customer support. server error. i would appreciate your assistance.,technical,low,technical_low
+i contacted customer support. email not working. i have a small question about this issue.,technical,low,technical_low
+i need assistance with my request. software bug. there is no immediate rush.,technical,low,technical_low
+i am facing this problem today. software bug. please help me when possible.,technical,low,technical_low
+i noticed this while using the service. system failure. i would appreciate your assistance.,technical,low,technical_low
+i need assistance with my request. website not loading. i would appreciate your assistance.,technical,low,technical_low
+i am facing this problem today. login error. please help me when possible.,technical,low,technical_low
+i need assistance with my request. email not working. there is no immediate rush.,technical,low,technical_low
+i noticed this while using the service. system failure. i need help resolving this issue soon.,technical,medium,technical_medium
+i contacted customer support. website not loading. please look into this problem.,technical,medium,technical_medium
+i noticed this while using the service. website not loading. please look into this problem.,technical,medium,technical_medium
+i contacted customer support. email not working. i am waiting for a solution.,technical,medium,technical_medium
+i noticed this while using the service. website not loading. i need help resolving this issue soon.,technical,medium,technical_medium
+i contacted customer support. page not responding. this issue is affecting my work.,technical,medium,technical_medium
+i contacted customer support. application crashing. i need help resolving this issue soon.,technical,medium,technical_medium
+i noticed this while using the service. system failure. this issue is affecting my work.,technical,medium,technical_medium
+i noticed this while using the service. email not working. this issue is affecting my work.,technical,medium,technical_medium
+i contacted customer support. page not responding. i am waiting for a solution.,technical,medium,technical_medium
+i need assistance with my request. application crashing. this issue is affecting my work.,technical,medium,technical_medium
+i am facing this problem today. slow performance. i need help resolving this issue soon.,technical,medium,technical_medium
+i am facing this problem today. page not responding. please look into this problem.,technical,medium,technical_medium
+i contacted customer support. software bug. i am waiting for a solution.,technical,medium,technical_medium
+i need assistance with my request. password reset issue. please look into this problem.,technical,medium,technical_medium
+i need assistance with my request. page not responding. this issue is affecting my work.,technical,medium,technical_medium
+i am facing this problem today. password reset issue. i need help resolving this issue soon.,technical,medium,technical_medium
+i am facing this problem today. slow performance. i am waiting for a solution.,technical,medium,technical_medium
+i need assistance with my request. software bug. please look into this problem.,technical,medium,technical_medium
+i am facing this problem today. server error. i am waiting for a solution.,technical,medium,technical_medium
+i contacted customer support. email not working. i need help resolving this issue soon.,technical,medium,technical_medium
+i contacted customer support. page not responding. please look into this problem.,technical,medium,technical_medium
+i am facing this problem today. email not working. i need help resolving this issue soon.,technical,medium,technical_medium
+i need assistance with my request. website not loading. i am waiting for a solution.,technical,medium,technical_medium
+i am facing this problem today. password reset issue. i am waiting for a solution.,technical,medium,technical_medium
+i noticed this while using the service. password reset issue. this issue is affecting my work.,technical,medium,technical_medium
+i contacted customer support. website not loading. i need help resolving this issue soon.,technical,medium,technical_medium
+i need assistance with my request. server error. please look into this problem.,technical,medium,technical_medium
+i noticed this while using the service. login error. please look into this problem.,technical,medium,technical_medium
+i need assistance with my request. password reset issue. this issue is affecting my work.,technical,medium,technical_medium
+i contacted customer support. password reset issue. this issue is affecting my work.,technical,medium,technical_medium
+i noticed this while using the service. login error. i need help resolving this issue soon.,technical,medium,technical_medium
+i need assistance with my request. website not loading. i need help resolving this issue soon.,technical,medium,technical_medium
+i need assistance with my request. server error. this issue is affecting my work.,technical,medium,technical_medium
+i contacted customer support. server error. i need help resolving this issue soon.,technical,medium,technical_medium
+i am facing this problem today. login error. please look into this problem.,technical,medium,technical_medium
+i noticed this while using the service. website not loading. i am waiting for a solution.,technical,medium,technical_medium
+i contacted customer support. login error. this issue is affecting my work.,technical,medium,technical_medium
+i noticed this while using the service. page not responding. this issue is affecting my work.,technical,medium,technical_medium
+i contacted customer support. login error. please look into this problem.,technical,medium,technical_medium
+i contacted customer support. server error. i need an immediate solution.,technical,high,technical_high
+i need assistance with my request. website not loading. this is extremely urgent.,technical,high,technical_high
+i am facing this problem today. page not responding. this is extremely urgent.,technical,high,technical_high
+i contacted customer support. password reset issue. this problem is causing serious trouble.,technical,high,technical_high
+i am facing this problem today. slow performance. i need an immediate solution.,technical,high,technical_high
+i contacted customer support. email not working. this problem is causing serious trouble.,technical,high,technical_high
+i need assistance with my request. password reset issue. i need an immediate solution.,technical,high,technical_high
+i need assistance with my request. page not responding. please resolve this as soon as possible.,technical,high,technical_high
+i noticed this while using the service. application crashing. this is extremely urgent.,technical,high,technical_high
+i need assistance with my request. system failure. this is extremely urgent.,technical,high,technical_high
+i am facing this problem today. system failure. this is extremely urgent.,technical,high,technical_high
+i noticed this while using the service. email not working. please resolve this as soon as possible.,technical,high,technical_high
+i need assistance with my request. password reset issue. this problem is causing serious trouble.,technical,high,technical_high
+i contacted customer support. system failure. i need an immediate solution.,technical,high,technical_high
+i contacted customer support. software bug. please resolve this as soon as possible.,technical,high,technical_high
+i contacted customer support. password reset issue. this is extremely urgent.,technical,high,technical_high
+i contacted customer support. website not loading. please resolve this as soon as possible.,technical,high,technical_high
+i am facing this problem today. page not responding. this problem is causing serious trouble.,technical,high,technical_high
+i need assistance with my request. software bug. this problem is causing serious trouble.,technical,high,technical_high
+i need assistance with my request. server error. please resolve this as soon as possible.,technical,high,technical_high
+i contacted customer support. software bug. this problem is causing serious trouble.,technical,high,technical_high
+i noticed this while using the service. software bug. please resolve this as soon as possible.,technical,high,technical_high
+i am facing this problem today. email not working. i need an immediate solution.,technical,high,technical_high
+i noticed this while using the service. login error. this problem is causing serious trouble.,technical,high,technical_high
+i noticed this while using the service. website not loading. please resolve this as soon as possible.,technical,high,technical_high
+i am facing this problem today. login error. this problem is causing serious trouble.,technical,high,technical_high
+i am facing this problem today. software bug. i need an immediate solution.,technical,high,technical_high
+i need assistance with my request. server error. i need an immediate solution.,technical,high,technical_high
+i am facing this problem today. website not loading. please resolve this as soon as possible.,technical,high,technical_high
+i am facing this problem today. password reset issue. this problem is causing serious trouble.,technical,high,technical_high
+i noticed this while using the service. password reset issue. this is extremely urgent.,technical,high,technical_high
+i contacted customer support. system failure. this is extremely urgent.,technical,high,technical_high
+i need assistance with my request. email not working. this is extremely urgent.,technical,high,technical_high
+i noticed this while using the service. website not loading. this is extremely urgent.,technical,high,technical_high
+i noticed this while using the service. system failure. please resolve this as soon as possible.,technical,high,technical_high
+i am facing this problem today. website not loading. i need an immediate solution.,technical,high,technical_high
+i am facing this problem today. application crashing. this is extremely urgent.,technical,high,technical_high
+i am facing this problem today. password reset issue. please resolve this as soon as possible.,technical,high,technical_high
+i am facing this problem today. website not loading. this problem is causing serious trouble.,technical,high,technical_high
+i am facing this problem today. software bug. this problem is causing serious trouble.,technical,high,technical_high
+i am facing this problem today. update profile. i have a small question about this issue.,account,low,account_low
+i noticed this while using the service. username issue. i have a small question about this issue.,account,low,account_low
+i contacted customer support. account access. i would appreciate your assistance.,account,low,account_low
+i noticed this while using the service. update profile. there is no immediate rush.,account,low,account_low
+i contacted customer support. account locked. i would appreciate your assistance.,account,low,account_low
+i need assistance with my request. account access. there is no immediate rush.,account,low,account_low
+i am facing this problem today. account locked. i have a small question about this issue.,account,low,account_low
+i am facing this problem today. update profile. please help me when possible.,account,low,account_low
+i contacted customer support. delete account. i would appreciate your assistance.,account,low,account_low
+i need assistance with my request. change email address. there is no immediate rush.,account,low,account_low
+i contacted customer support. two factor authentication. there is no immediate rush.,account,low,account_low
+i contacted customer support. username issue. i would appreciate your assistance.,account,low,account_low
+i am facing this problem today. username issue. there is no immediate rush.,account,low,account_low
+i need assistance with my request. delete account. please help me when possible.,account,low,account_low
+i need assistance with my request. two factor authentication. please help me when possible.,account,low,account_low
+i am facing this problem today. account locked. i would appreciate your assistance.,account,low,account_low
+i need assistance with my request. registration problem. please help me when possible.,account,low,account_low
+i noticed this while using the service. two factor authentication. i have a small question about this issue.,account,low,account_low
+i contacted customer support. account locked. i have a small question about this issue.,account,low,account_low
+i am facing this problem today. two factor authentication. i have a small question about this issue.,account,low,account_low
+i am facing this problem today. account verification. i have a small question about this issue.,account,low,account_low
+i contacted customer support. username issue. please help me when possible.,account,low,account_low
+i noticed this while using the service. account verification. there is no immediate rush.,account,low,account_low
+i contacted customer support. two factor authentication. i would appreciate your assistance.,account,low,account_low
+i contacted customer support. registration problem. please help me when possible.,account,low,account_low
+i am facing this problem today. change email address. please help me when possible.,account,low,account_low
+i contacted customer support. delete account. i have a small question about this issue.,account,low,account_low
+i am facing this problem today. account verification. there is no immediate rush.,account,low,account_low
+i am facing this problem today. delete account. please help me when possible.,account,low,account_low
+i need assistance with my request. account locked. i would appreciate your assistance.,account,low,account_low
+i contacted customer support. registration problem. i have a small question about this issue.,account,low,account_low
+i contacted customer support. profile information. i have a small question about this issue.,account,low,account_low
+i need assistance with my request. account access. i have a small question about this issue.,account,low,account_low
+i need assistance with my request. account locked. please help me when possible.,account,low,account_low
+i need assistance with my request. account verification. there is no immediate rush.,account,low,account_low
+i noticed this while using the service. delete account. i would appreciate your assistance.,account,low,account_low
+i contacted customer support. account verification. i have a small question about this issue.,account,low,account_low
+i noticed this while using the service. username issue. please help me when possible.,account,low,account_low
+i noticed this while using the service. two factor authentication. i would appreciate your assistance.,account,low,account_low
+i am facing this problem today. account access. there is no immediate rush.,account,low,account_low
+i contacted customer support. change email address. this issue is affecting my work.,account,medium,account_medium
+i need assistance with my request. account locked. i am waiting for a solution.,account,medium,account_medium
+i need assistance with my request. account access. i need help resolving this issue soon.,account,medium,account_medium
+i contacted customer support. update profile. please look into this problem.,account,medium,account_medium
+i am facing this problem today. change email address. i am waiting for a solution.,account,medium,account_medium
+i noticed this while using the service. update profile. i need help resolving this issue soon.,account,medium,account_medium
+i contacted customer support. registration problem. this issue is affecting my work.,account,medium,account_medium
+i need assistance with my request. registration problem. this issue is affecting my work.,account,medium,account_medium
+i contacted customer support. delete account. i am waiting for a solution.,account,medium,account_medium
+i am facing this problem today. two factor authentication. please look into this problem.,account,medium,account_medium
+i need assistance with my request. update profile. i am waiting for a solution.,account,medium,account_medium
+i noticed this while using the service. registration problem. i need help resolving this issue soon.,account,medium,account_medium
+i am facing this problem today. delete account. i am waiting for a solution.,account,medium,account_medium
+i need assistance with my request. account locked. this issue is affecting my work.,account,medium,account_medium
+i contacted customer support. registration problem. i am waiting for a solution.,account,medium,account_medium
+i am facing this problem today. two factor authentication. this issue is affecting my work.,account,medium,account_medium
+i noticed this while using the service. account access. please look into this problem.,account,medium,account_medium
+i contacted customer support. profile information. i need help resolving this issue soon.,account,medium,account_medium
+i need assistance with my request. account verification. i need help resolving this issue soon.,account,medium,account_medium
+i contacted customer support. delete account. please look into this problem.,account,medium,account_medium
+i need assistance with my request. account access. i am waiting for a solution.,account,medium,account_medium
+i noticed this while using the service. delete account. i am waiting for a solution.,account,medium,account_medium
+i am facing this problem today. account verification. i need help resolving this issue soon.,account,medium,account_medium
+i noticed this while using the service. two factor authentication. please look into this problem.,account,medium,account_medium
+i noticed this while using the service. change email address. i need help resolving this issue soon.,account,medium,account_medium
+i contacted customer support. account verification. i am waiting for a solution.,account,medium,account_medium
+i noticed this while using the service. username issue. please look into this problem.,account,medium,account_medium
+i am facing this problem today. account access. this issue is affecting my work.,account,medium,account_medium
+i need assistance with my request. update profile. i need help resolving this issue soon.,account,medium,account_medium
+i need assistance with my request. account locked. i need help resolving this issue soon.,account,medium,account_medium
+i am facing this problem today. account access. i am waiting for a solution.,account,medium,account_medium
+i noticed this while using the service. update profile. this issue is affecting my work.,account,medium,account_medium
+i am facing this problem today. account access. i need help resolving this issue soon.,account,medium,account_medium
+i contacted customer support. account verification. please look into this problem.,account,medium,account_medium
+i am facing this problem today. update profile. this issue is affecting my work.,account,medium,account_medium
+i contacted customer support. account verification. i need help resolving this issue soon.,account,medium,account_medium
+i am facing this problem today. account access. please look into this problem.,account,medium,account_medium
+i contacted customer support. update profile. i need help resolving this issue soon.,account,medium,account_medium
+i am facing this problem today. username issue. please look into this problem.,account,medium,account_medium
+i contacted customer support. change email address. i am waiting for a solution.,account,medium,account_medium
+i noticed this while using the service. update profile. this is extremely urgent.,account,high,account_high
+i need assistance with my request. delete account. this problem is causing serious trouble.,account,high,account_high
+i need assistance with my request. profile information. this problem is causing serious trouble.,account,high,account_high
+i contacted customer support. account verification. please resolve this as soon as possible.,account,high,account_high
+i contacted customer support. change email address. please resolve this as soon as possible.,account,high,account_high
+i contacted customer support. username issue. this is extremely urgent.,account,high,account_high
+i am facing this problem today. account access. please resolve this as soon as possible.,account,high,account_high
+i noticed this while using the service. account verification. this problem is causing serious trouble.,account,high,account_high
+i am facing this problem today. account access. i need an immediate solution.,account,high,account_high
+i need assistance with my request. account locked. this is extremely urgent.,account,high,account_high
+i noticed this while using the service. account access. this problem is causing serious trouble.,account,high,account_high
+i contacted customer support. account verification. this problem is causing serious trouble.,account,high,account_high
+i need assistance with my request. update profile. please resolve this as soon as possible.,account,high,account_high
+i need assistance with my request. change email address. this is extremely urgent.,account,high,account_high
+i am facing this problem today. account verification. this is extremely urgent.,account,high,account_high
+i noticed this while using the service. update profile. this problem is causing serious trouble.,account,high,account_high
+i am facing this problem today. update profile. please resolve this as soon as possible.,account,high,account_high
+i noticed this while using the service. registration problem. i need an immediate solution.,account,high,account_high
+i am facing this problem today. change email address. i need an immediate solution.,account,high,account_high
+i noticed this while using the service. account verification. i need an immediate solution.,account,high,account_high
+i contacted customer support. registration problem. this problem is causing serious trouble.,account,high,account_high
+i noticed this while using the service. delete account. i need an immediate solution.,account,high,account_high
+i am facing this problem today. profile information. i need an immediate solution.,account,high,account_high
+i contacted customer support. delete account. i need an immediate solution.,account,high,account_high
+i noticed this while using the service. registration problem. this is extremely urgent.,account,high,account_high
+i noticed this while using the service. account access. this is extremely urgent.,account,high,account_high
+i noticed this while using the service. username issue. this problem is causing serious trouble.,account,high,account_high
+i contacted customer support. account verification. this is extremely urgent.,account,high,account_high
+i noticed this while using the service. account locked. this problem is causing serious trouble.,account,high,account_high
+i am facing this problem today. update profile. i need an immediate solution.,account,high,account_high
+i contacted customer support. two factor authentication. this problem is causing serious trouble.,account,high,account_high
+i need assistance with my request. account verification. i need an immediate solution.,account,high,account_high
+i am facing this problem today. account locked. please resolve this as soon as possible.,account,high,account_high
+i contacted customer support. account locked. this is extremely urgent.,account,high,account_high
+i need assistance with my request. change email address. please resolve this as soon as possible.,account,high,account_high
+i need assistance with my request. two factor authentication. this is extremely urgent.,account,high,account_high
+i contacted customer support. update profile. this is extremely urgent.,account,high,account_high
+i noticed this while using the service. profile information. this is extremely urgent.,account,high,account_high
+i noticed this while using the service. change email address. this is extremely urgent.,account,high,account_high
+i contacted customer support. update profile. i need an immediate solution.,account,high,account_high
+i noticed this while using the service. delivery confirmation. i have a small question about this issue.,delivery,low,delivery_low
+i noticed this while using the service. courier problem. i would appreciate your assistance.,delivery,low,delivery_low
+i noticed this while using the service. tracking not updated. i would appreciate your assistance.,delivery,low,delivery_low
+i am facing this problem today. courier problem. i would appreciate your assistance.,delivery,low,delivery_low
+i need assistance with my request. package delayed. i have a small question about this issue.,delivery,low,delivery_low
+i contacted customer support. wrong delivery address. i would appreciate your assistance.,delivery,low,delivery_low
+i am facing this problem today. wrong delivery address. i have a small question about this issue.,delivery,low,delivery_low
+i need assistance with my request. missing package. please help me when possible.,delivery,low,delivery_low
+i am facing this problem today. courier problem. there is no immediate rush.,delivery,low,delivery_low
+i noticed this while using the service. package delayed. there is no immediate rush.,delivery,low,delivery_low
+i need assistance with my request. late shipment. i would appreciate your assistance.,delivery,low,delivery_low
+i need assistance with my request. package not received. i would appreciate your assistance.,delivery,low,delivery_low
+i noticed this while using the service. missing package. please help me when possible.,delivery,low,delivery_low
+i need assistance with my request. tracking not updated. i would appreciate your assistance.,delivery,low,delivery_low
+i contacted customer support. missing package. i have a small question about this issue.,delivery,low,delivery_low
+i need assistance with my request. package delayed. there is no immediate rush.,delivery,low,delivery_low
+i need assistance with my request. damaged package. i would appreciate your assistance.,delivery,low,delivery_low
+i noticed this while using the service. late shipment. i would appreciate your assistance.,delivery,low,delivery_low
+i contacted customer support. package not received. i have a small question about this issue.,delivery,low,delivery_low
+i am facing this problem today. late shipment. there is no immediate rush.,delivery,low,delivery_low
+i noticed this while using the service. delivery status. please help me when possible.,delivery,low,delivery_low
+i am facing this problem today. delivery status. i would appreciate your assistance.,delivery,low,delivery_low
+i need assistance with my request. wrong delivery address. there is no immediate rush.,delivery,low,delivery_low
+i need assistance with my request. late shipment. there is no immediate rush.,delivery,low,delivery_low
+i contacted customer support. tracking not updated. there is no immediate rush.,delivery,low,delivery_low
+i am facing this problem today. missing package. please help me when possible.,delivery,low,delivery_low
+i contacted customer support. delivery status. i would appreciate your assistance.,delivery,low,delivery_low
+i noticed this while using the service. missing package. there is no immediate rush.,delivery,low,delivery_low
+i noticed this while using the service. missing package. i would appreciate your assistance.,delivery,low,delivery_low
+i noticed this while using the service. tracking not updated. there is no immediate rush.,delivery,low,delivery_low
+i need assistance with my request. package delayed. please help me when possible.,delivery,low,delivery_low
+i am facing this problem today. courier problem. i have a small question about this issue.,delivery,low,delivery_low
+i noticed this while using the service. late shipment. please help me when possible.,delivery,low,delivery_low
+i contacted customer support. tracking not updated. please help me when possible.,delivery,low,delivery_low
+i am facing this problem today. delivery confirmation. please help me when possible.,delivery,low,delivery_low
+i contacted customer support. delivery status. please help me when possible.,delivery,low,delivery_low
+i need assistance with my request. tracking not updated. please help me when possible.,delivery,low,delivery_low
+i am facing this problem today. delivery confirmation. i would appreciate your assistance.,delivery,low,delivery_low
+i need assistance with my request. package not received. i have a small question about this issue.,delivery,low,delivery_low
+i noticed this while using the service. package not received. please help me when possible.,delivery,low,delivery_low
+i am facing this problem today. delivery status. i am waiting for a solution.,delivery,medium,delivery_medium
+i contacted customer support. damaged package. please look into this problem.,delivery,medium,delivery_medium
+i contacted customer support. missing package. this issue is affecting my work.,delivery,medium,delivery_medium
+i am facing this problem today. wrong delivery address. this issue is affecting my work.,delivery,medium,delivery_medium
+i noticed this while using the service. tracking not updated. i need help resolving this issue soon.,delivery,medium,delivery_medium
+i noticed this while using the service. package delayed. this issue is affecting my work.,delivery,medium,delivery_medium
+i contacted customer support. delivery confirmation. this issue is affecting my work.,delivery,medium,delivery_medium
+i contacted customer support. delivery status. this issue is affecting my work.,delivery,medium,delivery_medium
+i am facing this problem today. delivery status. i need help resolving this issue soon.,delivery,medium,delivery_medium
+i noticed this while using the service. delivery confirmation. please look into this problem.,delivery,medium,delivery_medium
+i noticed this while using the service. late shipment. this issue is affecting my work.,delivery,medium,delivery_medium
+i need assistance with my request. damaged package. i am waiting for a solution.,delivery,medium,delivery_medium
+i need assistance with my request. delivery status. this issue is affecting my work.,delivery,medium,delivery_medium
+i noticed this while using the service. delivery status. this issue is affecting my work.,delivery,medium,delivery_medium
+i need assistance with my request. package delayed. please look into this problem.,delivery,medium,delivery_medium
+i noticed this while using the service. delivery status. i need help resolving this issue soon.,delivery,medium,delivery_medium
+i need assistance with my request. tracking not updated. please look into this problem.,delivery,medium,delivery_medium
+i contacted customer support. late shipment. please look into this problem.,delivery,medium,delivery_medium
+i am facing this problem today. damaged package. please look into this problem.,delivery,medium,delivery_medium
+i noticed this while using the service. wrong delivery address. i need help resolving this issue soon.,delivery,medium,delivery_medium
+i noticed this while using the service. courier problem. i am waiting for a solution.,delivery,medium,delivery_medium
+i noticed this while using the service. package not received. please look into this problem.,delivery,medium,delivery_medium
+i need assistance with my request. courier problem. i need help resolving this issue soon.,delivery,medium,delivery_medium
+i am facing this problem today. courier problem. i am waiting for a solution.,delivery,medium,delivery_medium
+i need assistance with my request. courier problem. i am waiting for a solution.,delivery,medium,delivery_medium
+i am facing this problem today. package delayed. please look into this problem.,delivery,medium,delivery_medium
+i noticed this while using the service. wrong delivery address. i am waiting for a solution.,delivery,medium,delivery_medium
+i need assistance with my request. damaged package. i need help resolving this issue soon.,delivery,medium,delivery_medium
+i noticed this while using the service. missing package. i am waiting for a solution.,delivery,medium,delivery_medium
+i am facing this problem today. damaged package. i need help resolving this issue soon.,delivery,medium,delivery_medium
+i need assistance with my request. package not received. this issue is affecting my work.,delivery,medium,delivery_medium
+i contacted customer support. package not received. i am waiting for a solution.,delivery,medium,delivery_medium
+i am facing this problem today. tracking not updated. i am waiting for a solution.,delivery,medium,delivery_medium
+i contacted customer support. missing package. i am waiting for a solution.,delivery,medium,delivery_medium
+i noticed this while using the service. late shipment. i am waiting for a solution.,delivery,medium,delivery_medium
+i contacted customer support. tracking not updated. please look into this problem.,delivery,medium,delivery_medium
+i noticed this while using the service. package not received. i am waiting for a solution.,delivery,medium,delivery_medium
+i am facing this problem today. delivery status. please look into this problem.,delivery,medium,delivery_medium
+i noticed this while using the service. damaged package. i am waiting for a solution.,delivery,medium,delivery_medium
+i noticed this while using the service. damaged package. i need help resolving this issue soon.,delivery,medium,delivery_medium
+i noticed this while using the service. wrong delivery address. this problem is causing serious trouble.,delivery,high,delivery_high
+i need assistance with my request. tracking not updated. this is extremely urgent.,delivery,high,delivery_high
+i am facing this problem today. package not received. this is extremely urgent.,delivery,high,delivery_high
+i contacted customer support. delivery status. this is extremely urgent.,delivery,high,delivery_high
+i noticed this while using the service. damaged package. this is extremely urgent.,delivery,high,delivery_high
+i am facing this problem today. package delayed. please resolve this as soon as possible.,delivery,high,delivery_high
+i am facing this problem today. tracking not updated. this problem is causing serious trouble.,delivery,high,delivery_high
+i contacted customer support. package delayed. this is extremely urgent.,delivery,high,delivery_high
+i noticed this while using the service. courier problem. i need an immediate solution.,delivery,high,delivery_high
+i noticed this while using the service. courier problem. please resolve this as soon as possible.,delivery,high,delivery_high
+i need assistance with my request. delivery status. this is extremely urgent.,delivery,high,delivery_high
+i noticed this while using the service. late shipment. this problem is causing serious trouble.,delivery,high,delivery_high
+i need assistance with my request. tracking not updated. this problem is causing serious trouble.,delivery,high,delivery_high
+i noticed this while using the service. wrong delivery address. this is extremely urgent.,delivery,high,delivery_high
+i contacted customer support. late shipment. i need an immediate solution.,delivery,high,delivery_high
+i contacted customer support. late shipment. this is extremely urgent.,delivery,high,delivery_high
+i am facing this problem today. wrong delivery address. this problem is causing serious trouble.,delivery,high,delivery_high
+i contacted customer support. damaged package. this problem is causing serious trouble.,delivery,high,delivery_high
+i noticed this while using the service. courier problem. this is extremely urgent.,delivery,high,delivery_high
+i am facing this problem today. damaged package. this problem is causing serious trouble.,delivery,high,delivery_high
+i contacted customer support. tracking not updated. please resolve this as soon as possible.,delivery,high,delivery_high
+i am facing this problem today. late shipment. this is extremely urgent.,delivery,high,delivery_high
+i am facing this problem today. tracking not updated. i need an immediate solution.,delivery,high,delivery_high
+i am facing this problem today. damaged package. please resolve this as soon as possible.,delivery,high,delivery_high
+i contacted customer support. missing package. this is extremely urgent.,delivery,high,delivery_high
+i noticed this while using the service. delivery status. this is extremely urgent.,delivery,high,delivery_high
+i am facing this problem today. tracking not updated. please resolve this as soon as possible.,delivery,high,delivery_high
+i noticed this while using the service. tracking not updated. this is extremely urgent.,delivery,high,delivery_high
+i contacted customer support. missing package. this problem is causing serious trouble.,delivery,high,delivery_high
+i noticed this while using the service. damaged package. this problem is causing serious trouble.,delivery,high,delivery_high
+i need assistance with my request. package not received. i need an immediate solution.,delivery,high,delivery_high
+i contacted customer support. package not received. please resolve this as soon as possible.,delivery,high,delivery_high
+i need assistance with my request. courier problem. this is extremely urgent.,delivery,high,delivery_high
+i contacted customer support. missing package. i need an immediate solution.,delivery,high,delivery_high
+i need assistance with my request. wrong delivery address. please resolve this as soon as possible.,delivery,high,delivery_high
+i am facing this problem today. delivery status. i need an immediate solution.,delivery,high,delivery_high
+i contacted customer support. tracking not updated. i need an immediate solution.,delivery,high,delivery_high
+i need assistance with my request. damaged package. please resolve this as soon as possible.,delivery,high,delivery_high
+i am facing this problem today. delivery confirmation. this problem is causing serious trouble.,delivery,high,delivery_high
+i need assistance with my request. courier problem. please resolve this as soon as possible.,delivery,high,delivery_high
+i need assistance with my request. return product. i have a small question about this issue.,order,low,order_low
+i am facing this problem today. order status. please help me when possible.,order,low,order_low
+i noticed this while using the service. order status. i have a small question about this issue.,order,low,order_low
+i noticed this while using the service. order processing. i would appreciate your assistance.,order,low,order_low
+i need assistance with my request. order confirmation. please help me when possible.,order,low,order_low
+i need assistance with my request. product unavailable. i have a small question about this issue.,order,low,order_low
+i noticed this while using the service. order status. there is no immediate rush.,order,low,order_low
+i am facing this problem today. wrong product. there is no immediate rush.,order,low,order_low
+i noticed this while using the service. modify order. please help me when possible.,order,low,order_low
+i contacted customer support. missing item. there is no immediate rush.,order,low,order_low
+i am facing this problem today. product unavailable. i have a small question about this issue.,order,low,order_low
+i noticed this while using the service. return product. please help me when possible.,order,low,order_low
+i am facing this problem today. modify order. please help me when possible.,order,low,order_low
+i contacted customer support. order confirmation. i would appreciate your assistance.,order,low,order_low
+i am facing this problem today. missing item. i would appreciate your assistance.,order,low,order_low
+i noticed this while using the service. order confirmation. there is no immediate rush.,order,low,order_low
+i need assistance with my request. order confirmation. i have a small question about this issue.,order,low,order_low
+i noticed this while using the service. wrong product. please help me when possible.,order,low,order_low
+i need assistance with my request. cancel order. please help me when possible.,order,low,order_low
+i am facing this problem today. cancel order. there is no immediate rush.,order,low,order_low
+i need assistance with my request. order confirmation. i would appreciate your assistance.,order,low,order_low
+i noticed this while using the service. order processing. there is no immediate rush.,order,low,order_low
+i need assistance with my request. modify order. i have a small question about this issue.,order,low,order_low
+i contacted customer support. order status. please help me when possible.,order,low,order_low
+i need assistance with my request. exchange request. there is no immediate rush.,order,low,order_low
+i noticed this while using the service. order confirmation. i have a small question about this issue.,order,low,order_low
+i need assistance with my request. exchange request. i have a small question about this issue.,order,low,order_low
+i need assistance with my request. order status. i would appreciate your assistance.,order,low,order_low
+i need assistance with my request. exchange request. please help me when possible.,order,low,order_low
+i am facing this problem today. product unavailable. there is no immediate rush.,order,low,order_low
+i need assistance with my request. product unavailable. i would appreciate your assistance.,order,low,order_low
+i noticed this while using the service. cancel order. i have a small question about this issue.,order,low,order_low
+i am facing this problem today. modify order. there is no immediate rush.,order,low,order_low
+i am facing this problem today. exchange request. i have a small question about this issue.,order,low,order_low
+i am facing this problem today. order processing. there is no immediate rush.,order,low,order_low
+i contacted customer support. modify order. i would appreciate your assistance.,order,low,order_low
+i need assistance with my request. modify order. please help me when possible.,order,low,order_low
+i noticed this while using the service. order processing. please help me when possible.,order,low,order_low
+i noticed this while using the service. return product. there is no immediate rush.,order,low,order_low
+i need assistance with my request. missing item. i have a small question about this issue.,order,low,order_low
+i need assistance with my request. order status. please look into this problem.,order,medium,order_medium
+i contacted customer support. cancel order. i am waiting for a solution.,order,medium,order_medium
+i need assistance with my request. product unavailable. i am waiting for a solution.,order,medium,order_medium
+i am facing this problem today. order confirmation. i am waiting for a solution.,order,medium,order_medium
+i am facing this problem today. modify order. i am waiting for a solution.,order,medium,order_medium
+i contacted customer support. order status. please look into this problem.,order,medium,order_medium
+i need assistance with my request. wrong product. i need help resolving this issue soon.,order,medium,order_medium
+i am facing this problem today. order processing. i am waiting for a solution.,order,medium,order_medium
+i am facing this problem today. product unavailable. please look into this problem.,order,medium,order_medium
+i am facing this problem today. product unavailable. i am waiting for a solution.,order,medium,order_medium
+i noticed this while using the service. return product. i need help resolving this issue soon.,order,medium,order_medium
+i noticed this while using the service. order status. i need help resolving this issue soon.,order,medium,order_medium
+i noticed this while using the service. product unavailable. i need help resolving this issue soon.,order,medium,order_medium
+i noticed this while using the service. exchange request. i am waiting for a solution.,order,medium,order_medium
+i contacted customer support. product unavailable. i am waiting for a solution.,order,medium,order_medium
+i need assistance with my request. order status. i need help resolving this issue soon.,order,medium,order_medium
+i contacted customer support. wrong product. this issue is affecting my work.,order,medium,order_medium
+i noticed this while using the service. order status. this issue is affecting my work.,order,medium,order_medium
+i am facing this problem today. order status. i need help resolving this issue soon.,order,medium,order_medium
+i need assistance with my request. missing item. i need help resolving this issue soon.,order,medium,order_medium
+i contacted customer support. order processing. i am waiting for a solution.,order,medium,order_medium
+i need assistance with my request. missing item. please look into this problem.,order,medium,order_medium
+i noticed this while using the service. product unavailable. please look into this problem.,order,medium,order_medium
+i contacted customer support. order status. i am waiting for a solution.,order,medium,order_medium
+i noticed this while using the service. order confirmation. i am waiting for a solution.,order,medium,order_medium
+i need assistance with my request. product unavailable. this issue is affecting my work.,order,medium,order_medium
+i contacted customer support. order status. i need help resolving this issue soon.,order,medium,order_medium
+i am facing this problem today. modify order. i need help resolving this issue soon.,order,medium,order_medium
+i noticed this while using the service. missing item. this issue is affecting my work.,order,medium,order_medium
+i contacted customer support. order confirmation. i am waiting for a solution.,order,medium,order_medium
+i noticed this while using the service. missing item. please look into this problem.,order,medium,order_medium
+i noticed this while using the service. return product. please look into this problem.,order,medium,order_medium
+i noticed this while using the service. order processing. please look into this problem.,order,medium,order_medium
+i contacted customer support. order processing. i need help resolving this issue soon.,order,medium,order_medium
+i am facing this problem today. order processing. i need help resolving this issue soon.,order,medium,order_medium
+i need assistance with my request. cancel order. this issue is affecting my work.,order,medium,order_medium
+i noticed this while using the service. modify order. i need help resolving this issue soon.,order,medium,order_medium
+i contacted customer support. product unavailable. please look into this problem.,order,medium,order_medium
+i noticed this while using the service. modify order. i am waiting for a solution.,order,medium,order_medium
+i noticed this while using the service. order confirmation. i need help resolving this issue soon.,order,medium,order_medium
+i am facing this problem today. wrong product. i need an immediate solution.,order,high,order_high
+i need assistance with my request. order confirmation. i need an immediate solution.,order,high,order_high
+i contacted customer support. modify order. this is extremely urgent.,order,high,order_high
+i need assistance with my request. exchange request. please resolve this as soon as possible.,order,high,order_high
+i contacted customer support. exchange request. please resolve this as soon as possible.,order,high,order_high
+i contacted customer support. return product. i need an immediate solution.,order,high,order_high
+i need assistance with my request. product unavailable. please resolve this as soon as possible.,order,high,order_high
+i am facing this problem today. order status. i need an immediate solution.,order,high,order_high
+i contacted customer support. order processing. this problem is causing serious trouble.,order,high,order_high
+i am facing this problem today. cancel order. this problem is causing serious trouble.,order,high,order_high
+i contacted customer support. order confirmation. i need an immediate solution.,order,high,order_high
+i am facing this problem today. exchange request. please resolve this as soon as possible.,order,high,order_high
+i am facing this problem today. exchange request. this is extremely urgent.,order,high,order_high
+i noticed this while using the service. cancel order. i need an immediate solution.,order,high,order_high
+i noticed this while using the service. exchange request. this is extremely urgent.,order,high,order_high
+i need assistance with my request. order status. please resolve this as soon as possible.,order,high,order_high
+i noticed this while using the service. cancel order. this is extremely urgent.,order,high,order_high
+i need assistance with my request. return product. please resolve this as soon as possible.,order,high,order_high
+i contacted customer support. missing item. this problem is causing serious trouble.,order,high,order_high
+i am facing this problem today. order processing. this is extremely urgent.,order,high,order_high
+i contacted customer support. order processing. i need an immediate solution.,order,high,order_high
+i noticed this while using the service. product unavailable. please resolve this as soon as possible.,order,high,order_high
+i contacted customer support. order confirmation. please resolve this as soon as possible.,order,high,order_high
+i contacted customer support. order status. this problem is causing serious trouble.,order,high,order_high
+i noticed this while using the service. order processing. please resolve this as soon as possible.,order,high,order_high
+i noticed this while using the service. missing item. i need an immediate solution.,order,high,order_high
+i am facing this problem today. exchange request. this problem is causing serious trouble.,order,high,order_high
+i contacted customer support. product unavailable. please resolve this as soon as possible.,order,high,order_high
+i am facing this problem today. cancel order. i need an immediate solution.,order,high,order_high
+i contacted customer support. product unavailable. this problem is causing serious trouble.,order,high,order_high
+i need assistance with my request. return product. i need an immediate solution.,order,high,order_high
+i am facing this problem today. exchange request. i need an immediate solution.,order,high,order_high
+i need assistance with my request. wrong product. please resolve this as soon as possible.,order,high,order_high
+i am facing this problem today. product unavailable. please resolve this as soon as possible.,order,high,order_high
+i am facing this problem today. order confirmation. please resolve this as soon as possible.,order,high,order_high
+i noticed this while using the service. order status. i need an immediate solution.,order,high,order_high
+i noticed this while using the service. order processing. this problem is causing serious trouble.,order,high,order_high
+i am facing this problem today. missing item. this problem is causing serious trouble.,order,high,order_high
+i contacted customer support. missing item. i need an immediate solution.,order,high,order_high
+i am facing this problem today. cancel order. this is extremely urgent.,order,high,order_high
